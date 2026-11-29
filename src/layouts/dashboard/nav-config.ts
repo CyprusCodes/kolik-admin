@@ -88,7 +88,6 @@ export const navSections: NavSection[] = [
         href: paths.announcements,
         icon: CampaignIcon,
         description: "Banners and maintenance notices shown inside Kolik.",
-        comingSoon: true,
       },
     ],
   },

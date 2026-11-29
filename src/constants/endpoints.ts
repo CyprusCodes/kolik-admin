@@ -35,4 +35,11 @@ const platformUsers = {
   postUserSignOutEverywhere: (userId: number | string) => `/platform/users/${userId}/sign-out-everywhere`,
 };
 
-export { platformAuth, platform, organizations, platformUsers };
+const announcements = {
+  getAnnouncements: () => "/platform/announcements",
+  postAnnouncement: () => "/platform/announcements",
+  putAnnouncement: (announcementId: number | string) => `/platform/announcements/${announcementId}`,
+  deleteAnnouncement: (announcementId: number | string) => `/platform/announcements/${announcementId}`,
+};
+
+export { platformAuth, platform, organizations, platformUsers, announcements };
