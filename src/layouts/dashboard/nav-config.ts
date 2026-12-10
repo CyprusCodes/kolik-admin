@@ -3,6 +3,7 @@ import {
   Apartment as ApartmentIcon,
   Campaign as CampaignIcon,
   Flag as FlagIcon,
+  ForwardToInbox as ForwardToInboxIcon,
   Home as HomeIcon,
   ManageSearch as ManageSearchIcon,
   MonitorHeart as MonitorHeartIcon,
@@ -99,6 +100,12 @@ export const navSections: NavSection[] = [
         href: paths.health,
         icon: MonitorHeartIcon,
         description: "The kolik-api CloudWatch dashboard: errors, latency, traffic and resources.",
+      },
+      {
+        label: "Communication records",
+        href: paths.communicationRecords,
+        icon: ForwardToInboxIcon,
+        description: "Every email, SMS and push notification Kolik sent, across all organizations.",
       },
       {
         label: "Audit log",

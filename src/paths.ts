@@ -16,6 +16,7 @@ export const paths = {
   health: "/health",
   featureFlags: "/feature-flags",
   announcements: "/announcements",
+  communicationRecords: "/communication-records",
   auditLog: "/audit-log",
   team: "/team",
 };

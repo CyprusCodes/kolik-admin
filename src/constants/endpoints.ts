@@ -42,4 +42,10 @@ const announcements = {
   deleteAnnouncement: (announcementId: number | string) => `/platform/announcements/${announcementId}`,
 };
 
-export { platformAuth, platform, organizations, platformUsers, announcements };
+const communicationRecords = {
+  getRecordsPaginated: () => "/platform/communication-records-paginated",
+  getRecord: (recordKey: string) => `/platform/communication-records/${encodeURIComponent(recordKey)}`,
+  getTypes: () => "/platform/communication-records/types",
+};
+
+export { platformAuth, platform, organizations, platformUsers, announcements, communicationRecords };
