@@ -33,6 +33,7 @@ export const router = createBrowserRouter([
       { path: paths.sessionRecording, lazy: page(() => import("./pages/session-recording")) },
       { path: paths.health, lazy: page(() => import("./pages/platform-health")) },
       { path: paths.announcements, lazy: page(() => import("./pages/announcements")) },
+      { path: paths.communicationRecords, lazy: page(() => import("./pages/communication-records")) },
       { path: "/organizations/:organizationId", lazy: page(() => import("./pages/organizations/detail")) },
       ...comingSoon,
       { path: "*", element: <NotFoundPage /> },
