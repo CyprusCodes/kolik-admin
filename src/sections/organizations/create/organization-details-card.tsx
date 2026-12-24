@@ -1,10 +1,12 @@
-import { Autocomplete, Grid, MenuItem, TextField } from "@mui/material";
+import { Autocomplete, Grid, MenuItem, TextField, createFilterOptions } from "@mui/material";
 import { useQuery } from "@tanstack/react-query";
 import { AppCard, AppCardContent, AppCardHeader } from "src/components/kolik/app-card";
 import getOrganizations from "src/services/organizations/getOrganizations";
-import { countries } from "./countries";
+import { countries, countrySearchText } from "./countries";
 import { fieldProps } from "./field-props";
 import type { CreateOrganizationFormik } from "./use-create-organization-form";
+
+const filterCountries = createFilterOptions<string>({ stringify: countrySearchText });
 
 const OrganizationDetailsCard = ({ formik }: { formik: CreateOrganizationFormik }) => {
   const { data } = useQuery({
@@ -30,6 +32,7 @@ const OrganizationDetailsCard = ({ formik }: { formik: CreateOrganizationFormik 
           <Grid item xs={12} sm={6}>
             <Autocomplete
               options={countries}
+              filterOptions={filterCountries}
               value={formik.values.country}
               onChange={(_, value) => formik.setFieldValue("country", value)}
               onBlur={() => formik.setFieldTouched("country", true)}
